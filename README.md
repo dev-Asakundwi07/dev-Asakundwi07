@@ -17,8 +17,8 @@
 ## 🎯 Current Focus
 - Improving my programming fundamentals  
 - Building small projects to strengthen my skills
-- Built a Java SA ID validator(https://github.com/dev-Asakundwi07/SA-id-validator)
-- Buildling a Java Student Registration system (classes, emcapsulation, validation): [https://dev-asakundwi07.github.io/Student-registration-java/]
+- Built a Java SA ID validator: [SA-id-validator](https://github.com/dev-Asakundwi07/SA-id-validator)
+- Building a Java Student Registration system (classes, encapsulation, validation): [Student-registration-java](https://github.com/dev-Asakundwi07/Student-registration-java)
 
 ---
 
