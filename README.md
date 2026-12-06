@@ -10,8 +10,8 @@
 - Java ☕  
 - HTML  
 - CSS  
-- JavaScript  
-
+- JavaScript
+- Git and GitHub  
 ---
 
 ## 🎯 Current Focus
@@ -24,8 +24,8 @@
 
 ## 🚀 Goals
 - Become a skilled software developer  
-- Build real-world applications  
-- Contribute to open-source projects  
+- Build real-world applications with databases and APIs 
+- Make my first open-source projects  
 
 ---
 
