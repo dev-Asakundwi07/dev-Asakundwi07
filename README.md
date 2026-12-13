@@ -1,34 +1,31 @@
-# Hi there 👋, I'm Asakundwi
+# Hi, I'm Asakundwi Mpete 
 
-🎓 Computer Science student at TUT (Tshwane University of Technology)  
-💻 Passionate about software development and problem-solving  
-🚀 Currently learning and building with Java, HTML, CSS & JavaScript  
+### Aspiring software developer who learns by building
 
----
+I'm studying for a Diploma in Computer Science at Tshwane University of Technology (TUT). I turn what I learn into working projects, and **I'm open to internships, junior opportunities and collaborations.**
 
-## 🛠️ Languages & Technologies  
-- Java ☕  
-- HTML  
-- CSS  
-- JavaScript
-- Git and GitHub  
----
+## Featured projects
 
-## 🎯 Current Focus
-- Improving my programming fundamentals  
-- Building small projects to strengthen my skills
-- Built a Java SA ID validator: [SA-id-validator](https://github.com/dev-Asakundwi07/SA-id-validator)
-- Building a Java Student Registration system (classes, encapsulation, validation): [Student-registration-java](https://github.com/dev-Asakundwi07/Student-registration-java)
+| Project | Highlights | Built with |
+|---------|------------|------------|
+| **[Typing Test](https://github.com/dev-Asakundwi07/typing-test)**<br>[▶ Try it live](https://dev-asakundwi07.github.io/typing-test/) | Timed speed test with words per minute and accuracy | HTML, CSS, JavaScript |
+| **[TaskFlow](https://github.com/dev-Asakundwi07/taskflow)**<br>[▶ Try it live](https://dev-asakundwi07.github.io/taskflow/) | Task manager with search, filters, themes and saved data | HTML, CSS, JavaScript |
+| **[Student Management System](https://github.com/dev-Asakundwi07/student-management-system-java)** | A system for managing student information | Java |
+| **[SA ID Validator](https://github.com/dev-Asakundwi07/SA-id-validator)** | Validates and decodes South African ID numbers | Java |
 
----
+##  Skills
 
-## 🚀 Goals
-- Become a skilled software developer  
-- Build real-world applications with databases and APIs 
-- Make my first open-source projects  
+**Languages:** Java, JavaScript, HTML, CSS<br>
+**Tools:** Git, GitHub, VS Code
 
----
+##  Where I'm heading
 
-## 📫 Contact
-- GitHub: dev-Asakundwi07
-- Email: mpeteasakundwi@gmail.com
+I'm working towards building real-world applications with databases and APIs, and contributing to open source.
+
+##  Let's work together
+
+Have an opportunity or a project idea? I'd love to hear from you.
+
+-  [www.linkedin.com/in/asakundwi-mpete-b9a431398](https://www.linkedin.com/in/asakundwi-mpete-b9a431398)
+-  [mpeteasakundwi@gmail.com](mailto:mpeteasakundwi@gmail.com)
+-  **GitHub:** [dev-Asakundwi07](https://github.com/dev-Asakundwi07)
